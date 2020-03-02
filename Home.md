@@ -1,1 +1,1 @@
-Welcome to the AIR_VisualNovel_Project wiki!
+# Welcome to the AIR_VisualNovel_Project wiki!
